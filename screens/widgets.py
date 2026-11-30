@@ -11,3 +11,7 @@ class TransactionItem(ButtonBehavior, BoxLayout):
     subtitle = StringProperty("")
     amount_text = StringProperty("")
     amount_color = ListProperty([0, 0, 0, 1])
+class NameRow(BoxLayout):
+    """Fila de una lista editable. Los botones se añaden en el Paso 5."""
+    name_id = NumericProperty(0)   # id del elemento en su tabla
+    item_name = StringProperty("")

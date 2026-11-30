@@ -12,9 +12,10 @@ from screens.add_transaction import AddTransactionScreen  # noqa: F401
 from screens.dashboard import DashboardScreen              # noqa: F401
 from screens.summary import SummaryScreen                  # noqa: F401
 from screens.widgets import TransactionItem                # noqa: F401
+from screens.manage_lists import ManageListsScreen         # noqa: F401
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-KV_FILES = ["common.kv", "dashboard.kv", "add_transaction.kv", "summary.kv", "main.kv"]
+KV_FILES = ["common.kv", "dashboard.kv", "add_transaction.kv", "summary.kv", "manage_lists.kv", "main.kv"]
 
 # Tamaño de ventana solo para probar en PC (en el celular se ignora)
 if platform in ("win", "linux", "macosx"):

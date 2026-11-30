@@ -83,3 +83,19 @@
         halign: 'right'
         valign: 'middle'
         text_size: self.size
+<NameRow>:
+    size_hint_y: None
+    height: dp(52)
+    padding: dp(12), dp(4)
+    canvas.before:
+        Color:
+            rgba: 1, 1, 1, 1
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [dp(10)]
+    Label:
+        text: root.item_name
+        halign: 'left'
+        valign: 'middle'
+        text_size: self.size

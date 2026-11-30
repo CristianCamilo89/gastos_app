@@ -12,6 +12,8 @@ BoxLayout:
             name: 'add'
         SummaryScreen:
             name: 'summary'
+        ManageListsScreen:
+            name: 'lists'
     BoxLayout:
         size_hint_y: None
         height: dp(56)
@@ -31,3 +33,6 @@ BoxLayout:
         NavButton:
             text: 'Resumen'
             on_release: sm.current = 'summary'
+        NavButton:
+            text: 'Listas'
+            on_release: sm.current = 'lists'
